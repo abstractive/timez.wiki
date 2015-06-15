@@ -44,13 +44,3 @@ _Response_
 1434394557
 ```
 ---
-**Get timestamp**
-
-_Request_
-```ruby
-time = Timez.get_time_timestamp('Asia/Colombo', 'YOUR_API_KEY')
-```
-_Response_
-```ruby
-1434394557
-```
