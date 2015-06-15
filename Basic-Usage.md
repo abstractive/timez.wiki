@@ -1,5 +1,3 @@
-#Welcome to the timez wiki!
-
 ##Basic Usage
 
 First of all Register on [timezonedb](http://timezonedb.com/register) to get your key to access the API.
